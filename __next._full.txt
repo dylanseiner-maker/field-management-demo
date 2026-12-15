@@ -1,0 +1,28 @@
+1:"/field-management-demo/_next/static/chunks/22gq8as4f48qa.js"
+2:"/field-management-demo/_next/static/chunks/0giukzx9t6uzp.js"
+3:"LoadingBoundaryProvider"
+4:I[39756,["$1","$2"],"$3"]
+5:"$Sreact.fragment"
+6:I[49830,["$1","$2"],"AppShell"]
+7:I[39756,["$1","$2"],"default"]
+8:I[37457,["$1","$2"],"default"]
+9:I[22016,["$1","$2"],""]
+b:"/field-management-demo/_next/static/chunks/43ygibqiihl3v.js"
+c:"/field-management-demo/_next/static/chunks/3et9-ap-ppmin.js"
+d:I[70553,["$1","$2","$b","$c"],"DashboardHome"]
+e:I[97367,["$1","$2"],"OutletBoundary"]
+f:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$1","$2"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$1","$2"],"$14"]
+17:I[68027,["$1","$2"],"default",1]
+:HL["/field-management-demo/_next/static/chunks/2r1iq6unobx97.css","style"]
+:HL["/field-management-demo/_next/static/media/source_sans_3_latin_wght_normal-s.p.3y33ar50ixvlj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/field-management-demo/_next/static/media/source_serif_4_latin_wght_normal-s.p.3_g1pg7bqcyap.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$5","c",{"children":[["$","$Ld",null,{}],[["$","script","script-0",{"src":"/field-management-demo/_next/static/chunks/43ygibqiihl3v.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/field-management-demo/_next/static/chunks/3et9-ap-ppmin.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L4",null,{"loading":[["$","section","l",{"className":"panel","aria-live":"polite","children":[["$","h1",null,{"children":"Loading"}],["$","p",null,{"className":"muted","children":"Opening the farm workspace…"}]]}],[],null],"children":["$","$5","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/field-management-demo/_next/static/chunks/2r1iq6unobx97.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/field-management-demo/_next/static/chunks/22gq8as4f48qa.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/field-management-demo/_next/static/chunks/0giukzx9t6uzp.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"_lycQq_variable Gztl3q_variable","children":["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L8",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"panel","children":[["$","p",null,{"className":"kicker","children":"Missing page"}],["$","h1",null,{"children":"That path is not in this app"}],["$","p",null,{"children":"Return to the dashboard and use the field, map, or backup links."}],["$","p",null,{"style":{"marginTop":"1rem"},"children":["$","$L9",null,{"className":"badge","href":"/","children":"Back to dashboard"}]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":["$","$5","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/field-management-demo/_next/static/chunks/2r1iq6unobx97.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"s52PlbMgHR2ZLBq4gjq8c"}
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#132e16"}]]
+18:I[27201,["$1","$2"],"IconMark"]
+10:null
+16:[["$","title","0",{"children":"Field Management"}],["$","meta","1",{"name":"description","content":"Offline-first farm field records. Stage 1 is local only on this device."}],["$","meta","2",{"name":"application-name","content":"Field Management"}],["$","link","3",{"rel":"manifest","href":"/field-management-demo/manifest.webmanifest","crossOrigin":"$undefined"}],["$","link","4",{"rel":"icon","href":"/field-management-demo/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","5",{"rel":"icon","href":"/field-management-demo/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","6",{"rel":"apple-touch-icon","href":"/field-management-demo/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","$L18","7",{}]]
