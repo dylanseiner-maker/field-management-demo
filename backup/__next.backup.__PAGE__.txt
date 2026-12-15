@@ -1,0 +1,35 @@
+1:"/field-management-demo/_next/static/chunks/22gq8as4f48qa.js"
+2:"/field-management-demo/_next/static/chunks/0giukzx9t6uzp.js"
+3:"LoadingBoundaryProvider"
+4:I[39756,["$1","$2"],"$3"]
+5:"$Sreact.fragment"
+6:I[49830,["$1","$2"],"AppShell"]
+7:I[39756,["$1","$2"],"default"]
+8:I[37457,["$1","$2"],"default"]
+9:I[22016,["$1","$2"],""]
+10:"/field-management-demo/_next/static/chunks/0ikdji5l7gpf-.js"
+11:"/field-management-demo/_next/static/chunks/3et9-ap-ppmin.js"
+12:I[92915,["$1","$2","$10","$11"],"BackupManager"]
+13:I[97367,["$1","$2"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$1","$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$1","$2"],"$19"]
+1b:I[27201,["$1","$2"],"IconMark"]
+:HL["/field-management-demo/_next/static/chunks/2r1iq6unobx97.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$5","c",{"children":[[["$","header",null,{"className":"page-head","children":[["$","p",null,{"className":"kicker","children":"This device"}],["$","h1",null,{"children":"Backup"}],["$","p",null,{"children":"Download the fields and logs stored in this browser, or merge a JSON file back onto this local operator."}]]}],["$","aside",null,{"className":"notice","role":"note","children":[["$","strong",null,{"children":"GitHub does not back up this farm"}],["$","p",null,{"children":"GitHub stores the source code. It does not store IndexedDB farm records. The browser can clear site data, which deletes fields and logs. Export a JSON file regularly and keep that file somewhere you control. Nothing here is cloud synced."}]]}],["$","aside",null,{"className":"notice","role":"note","children":[["$","strong",null,{"children":"Map tiles need a network"}],["$","p",null,{"children":"OpenStreetMap tiles are not included in the backup and are not saved for offline use. Field rows and logs still open from this device."}]]}],["$","$L12",null,{}]],[["$","script","script-0",{"src":"/field-management-demo/_next/static/chunks/0ikdji5l7gpf-.js","async":true}],["$","script","script-1",{"src":"/field-management-demo/_next/static/chunks/3et9-ap-ppmin.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$b"}}]]
+c:[["children",{"s":"backup","h":96,"d":{"r":["$","$5","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L4",null,{"loading":[["$","section","l",{"className":"panel","aria-live":"polite","children":[["$","h1",null,{"children":"Loading"}],["$","p",null,{"className":"muted","children":"Opening the farm workspace…"}]]}],[],null],"children":["$","$5","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/field-management-demo/_next/static/chunks/2r1iq6unobx97.css","precedence":"next"}],["$","script","script-0",{"src":"/field-management-demo/_next/static/chunks/22gq8as4f48qa.js","async":true}],["$","script","script-1",{"src":"/field-management-demo/_next/static/chunks/0giukzx9t6uzp.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"_lycQq_variable Gztl3q_variable","children":["$","$L6",null,{"children":["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","section",null,{"className":"panel","children":[["$","p",null,{"className":"kicker","children":"Missing page"}],["$","h1",null,{"children":"That path is not in this app"}],["$","p",null,{"children":"Return to the dashboard and use the field, map, or backup links."}],["$","p",null,{"style":{"marginTop":"1rem"},"children":["$","$L9",null,{"className":"badge","href":"/","children":"Back to dashboard"}]}]]}],[]]}]}]}]}]]}]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$5","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#132e16"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Backup · Field Management"}],["$","meta","1",{"name":"description","content":"Offline-first farm field records. Stage 1 is local only on this device."}],["$","meta","2",{"name":"application-name","content":"Field Management"}],["$","link","3",{"rel":"manifest","href":"/field-management-demo/manifest.webmanifest"}],["$","link","4",{"rel":"icon","href":"/field-management-demo/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","link","5",{"rel":"icon","href":"/field-management-demo/icons/icon-512.png","sizes":"512x512","type":"image/png"}],["$","link","6",{"rel":"apple-touch-icon","href":"/field-management-demo/icons/icon-192.png","sizes":"192x192","type":"image/png"}],["$","$L1b","7",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$b"}},"a":"$@1d","u":"$@1e","b":"EE5L2Emql0kZSECvhJo2-"}
+15:null
+b:300
+1e:true
+b:C
+1d:0
+d:"$undefined"
+a:"$undefined"
+1c:"$undefined"
+16:"$undefined"
